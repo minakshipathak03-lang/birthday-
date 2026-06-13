@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Challenge - Sis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Container for the initial button chase phase -->
+    <div id="game_container" class="container">
+        <!-- Initial button with your prompt text -->
+        <button id="runaway_btn">Click this sis! 💅</button>
+    </div>
+
+    <!-- Container for the final massive celebration (Matches the provided image) -->
+    <div id="game_over_reveal" class="reveal_screen hidden">
+        
+        <!-- Background Elements: Confetti and Floating Balloons -->
+        <div class="confetti_rain"></div>
+        <div id="balloon_container"></div>
+
+        <!-- Main Character Row: Teddy Bear and Party Cat -->
+        <div class="character_wrapper">
+            <img src="https://i.imgur.com/8Qj8mC1.png" alt="Teddy Bear in Pink Sweater" class="teddy_bear">
+            <img src="https://i.imgur.com/mO3h65M.png" alt="Cartoon Party Cat" class="party_cat">
+        </div>
+
+        <!-- Centerpiece: The Cake -->
+        <div class="cake_wrapper">
+            <img src="https://i.imgur.com/G35S8vC.png" alt="Tiered Happy 25th Cake" class="birthday_cake">
+        </div>
+
+        <!-- The Final Messages (Sibling Vibe) -->
+        <div class="final_messages">
+            <p class="congrats">YOU DID IT! 🎉 (Finally!)</p>
+            <p class="sister_message">Happy 25th Birthday to the one person who tolerates my existence. You're the real one. Now click the button below.</p>
+        </div>
+
+        <!-- Reset Button -->
+        <div class="btn_wrapper">
+            <button class="reset_btn" onclick="location.reload()">Reset & Try Again (I bet you can't beat me)</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
