@@ -1,0 +1,150 @@
+:root {
+    --bg-color: #fff0f5; /* Matching CSS hint in the image */
+    --card-bg: #fff;
+    --primary-pink: #ff758c;
+    --transition-speed: 1s; /* Matching transition hint in image */
+}
+
+body {
+    background-color: var(--bg-color);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    overflow: hidden;
+    color: #333;
+}
+
+/* --- Runaway Phase Styles --- */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+#runaway_btn {
+    position: absolute;
+    padding: 20px 40px;
+    background: var(--primary-pink);
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+    border-radius: 50px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: all 0.2s ease-out;
+    z-index: 1000;
+}
+
+#runaway_btn:hover {
+    box-shadow: 0 8px 25px rgba(255,117,140,0.5);
+}
+
+.hidden { display: none !important; }
+
+/* --- Reveal/Celebration Screen Styles (Matches Image) --- */
+.reveal_screen {
+    opacity: 0;
+    transition: opacity var(--transition-speed);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: var(--bg-color);
+    z-index: 10;
+}
+
+/* Character Styling (Bear, Cat, Cake) */
+.character_wrapper, .cake_wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    width: 100%;
+    margin-top: 10vh;
+}
+
+.teddy_bear { height: 35vh; }
+.party_cat { height: 25vh; margin-left: 5vw; }
+.cake_wrapper { margin-top: 5vh; }
+.birthday_cake { height: 25vh; }
+
+/* Final Message Box Styling */
+.final_messages {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 600px;
+    margin-top: 20px;
+    z-index: 100;
+}
+
+.congrats {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: var(--primary-pink);
+    margin: 0;
+}
+
+.sister_message {
+    font-size: 1.2rem;
+    color: #555;
+    margin: 10px 0 0 0;
+}
+
+/* Button & Confetti Wrapper */
+.btn_wrapper {
+    margin-top: 20px;
+    z-index: 100;
+}
+
+.reset_btn {
+    padding: 10px 20px;
+    border: 2px solid var(--primary-pink);
+    background: transparent;
+    color: var(--primary-pink);
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+/* Background Confetti & Balloons (CSS Only Animation) */
+.confetti_rain {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="10" height="10"><rect width="2" height="2" fill="red" x="1" y="1"/></svg>'); /* Simple placeholder */
+    z-index: 1;
+}
+
+#balloon_container {
+    position: fixed;
+    bottom: -10vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    z-index: 2;
+}
+
+.balloon {
+    width: 30px;
+    height: 40px;
+    background: var(--primary-pink);
+    border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+    animation: float_up 5s infinite;
+}
+
+@keyframes float_up {
+    0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(-120vh) rotate(360deg); opacity: 0; }
+}
